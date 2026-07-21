@@ -1,0 +1,6 @@
+{
+  "name": "Wavy Cubes Hero Background",
+  "description": "An interactive 3D wave grid of cubes built with Three.js and React, inspired by Franky's 3D wave grid.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
